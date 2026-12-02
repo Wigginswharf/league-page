@@ -1,9 +1,137 @@
 export const weeklyColumns = [
   {
+    slug: "2026-josh-198-still-lost-week-12",
+    issue: "2026 Week 12 Recap + Week 13 Outlook",
+    publishedAt: "2026-12-02T16:00:00.000Z",
+    title: "Josh Scored 198 Points and Still Found a Way to Lose.",
+    dek: "Jason dropped 230, Gibbs supplied 72 by himself, Keller seized the sixth seed, and Sugar Tits discovered that competence does not come with retroactive credit.",
+    readTime: "10 min read",
+    tags: [
+      "Week 12",
+      "Week 13 Outlook",
+      "Results",
+      "Standings",
+      "Transactions",
+      "NFL News",
+    ],
+    sections: [
+      {
+        heading: "Josh finally found 198 points; Tommy found 214",
+        paragraphs: [
+          "After scoring 50.90 and 69.04 in consecutive weeks, Josh produced 198.14 against Tommy. Joe Milton scored 46.09, DeVonta Smith erupted for 62.00, Tyler Allgeier added 21.85 and Jordan Mason supplied 16.50. Sugar Tits more than doubled the previous week’s output and posted the fifth-highest score in the league.",
+          "Tommy beat it anyway. Caleb Williams scored 36.05, Jaxon Smith-Njigba 36.80, Omarion Hampton 32.40 and Bucky Irving 45.45 as Sweet Tooth reached 214.25 and improved to 9-3. Jonah Coleman added 18.95 in his first game after coming over from Josh, because the schedule occasionally hires a screenwriter.",
+          "Josh fell to 1-11. The lineup was finally excellent, the opponent was merely better, and the season’s cruelest joke arrived after elimination had already made the standings immune to personal growth.",
+        ],
+      },
+      {
+        heading: "Jason answered last week’s loss with 230.62",
+        paragraphs: [
+          "Jason beat Kevin 230.62 to 144.10 and became the league’s first ten-win team. Javonte Williams scored 47.55, D’Andre Swift 32.45, Nico Collins 23.20, Amon-Ra St. Brown 28.60 and Jared Goff 22.57. Warren’s Moon Pies put nine starters in double figures and left San Francisco’s 26.00 on the bench like an emergency generator nobody needed.",
+          "Kevin received 26.50 from Minnesota’s defense and double figures from seven other starters, but no player reached 20. The 86.52-point loss dropped 5™ to 4-8. Jason now leads Level 11 by two games over Frank with two remaining, although the division has not been mathematically sealed because Frank can still force a 10-4 tie.",
+        ],
+      },
+      {
+        heading: "Gibbs scored 72.45 and made 217 feel economical",
+        paragraphs: [
+          "Casey beat John 217.04 to 154.46 behind Jahmyr Gibbs’ 72.45, Bijan Robinson’s 40.05, C.J. Stroud’s 30.39 and Washington’s 26.50. Gibbs alone outscored three Week 11 lineups and came within 10 points of half of John’s entire Week 12 total.",
+          "John received 45.15 from Jonathan Taylor, 30.36 from Bryce Young and 19.50 from Kyren Williams, but SNAFU fell to 5-7. Rabbit Walrus improved to 9-3 and kept a 179.81-point lead over Tommy in the First Class tiebreaker. The division race remains tied in the standings and deeply untied everywhere else.",
+        ],
+      },
+      {
+        heading:
+          "Brandon doubled Dustin; Brittany stopped losing; Keller took the six seed",
+        bullets: [
+          "Brandon 212.12, Dustin 104.79 — Chuba Hubbard scored 63.25, Chris Olave 27.90, Ollie Gordon II 23.30 and Christian McCaffrey 22.35. Skip’s Picks improved to 8-4, clinched What’s Your Name Again? and handed Austin’s Finest a fourth straight loss.",
+          "Brittany 163.16, Wesley 107.80 — Rhamondre Stevenson scored 52.50, James Cook III 34.50 and Emeka Egbuka 20.40. Badkittens ended a six-game losing streak and moved to 4-8. Wesley fell to 4-8 despite Rome Odunze’s 29.70.",
+          "Keller 164.14, Frank 156.52 — Blake Corum scored 45.50, Carnell Tate 30.10 and Joe Burrow 24.24. Dixienormous improved to 6-6 and moved one game ahead of John for the final wild card. Frank received 40.00 from Pittsburgh’s defense but fell to 8-4.",
+        ],
+      },
+      {
+        heading:
+          "Five playoff tickets are punched; six teams want the last one",
+        paragraphs: [
+          "Jason is 10-2. Casey and Tommy are 9-3. Frank and Brandon are 8-4. All five have mathematically secured playoff berths, and Brandon has clinched What’s Your Name Again? because every other team in the division is 4-8. Casey and Tommy still have First Class to settle; Jason and Frank still have Level 11 technically open.",
+          "Keller currently owns the sixth berth at 6-6. John is 5-7 with a 342.36-point advantage over Keller in Points For, which becomes lethal if they finish tied. Wesley, Brittany, Dustin and Kevin are all 4-8 and can still reach six wins. Their paths are narrow, crowded and dependent upon Keller and John discovering a shared interest in losing.",
+          "Josh remains the only team mathematically eliminated from the championship bracket. With two regular-season games left, the final berth belongs to Keller by record and to nearly everyone else by increasingly aggressive imagination.",
+        ],
+        source: {
+          label: "League Constitution — Sections 5.1 and 5.2",
+          href: "/constitution#section-5",
+        },
+      },
+      {
+        heading:
+          "The wire replaced two injured quarterbacks and left the pick ledger alone",
+        bullets: [
+          "Thursday, November 26 — Wesley added Anthony Richardson and dropped Reggie Virgil on a zero-dollar waiver. Jason added Xavier Restrepo later that evening.",
+          "Sunday, November 29 — Josh added Tommy Tremble.",
+          "Tuesday, December 1 — Brandon dropped Kyle McCord.",
+          "Wednesday, December 2 — Wesley spent $30 on Shedeur Sanders and dropped Deshaun Watson, then added kicker Andre Szmyt for zero dollars and dropped Bryce Lance. Brandon spent $4 on Spencer Rattler and added Kalif Raymond for zero dollars, dropping Harrison Wallace III.",
+        ],
+        paragraphs: [
+          "No trade completed after the deadline, none remains in Sleeper’s normal processing period and the 32-entry traded-pick ledger is unchanged from last week. Wesley and Brandon instead shopped in the quarterback aisle immediately after the NFL broke two starters.",
+        ],
+      },
+      {
+        heading:
+          "Watson and Shough went down; Sanders and Rattler went straight onto rosters",
+        paragraphs: [
+          "Cleveland announced Monday that Deshaun Watson suffered a fractured left tibial plateau and ligament damage and will undergo season-ending surgery. Shedeur Sanders will start going forward. Wesley responded Wednesday by spending $30 on Sanders and dropping Watson, which is less a waiver move than a direct transfer of the Browns depth chart into Warren’s World.",
+          "New Orleans quarterback Tyler Shough is expected to miss at least the next few games with a right shoulder injury, with doctors reportedly viewing it as roughly a six-week injury. Frank still rosters Shough; Brandon claimed expected starter Spencer Rattler for $4. One injury created a starter, and Brandon arrived with exact change.",
+        ],
+        source: {
+          label: "NFL.com — Watson injury and Browns quarterback change",
+          href: "https://www.nfl.com/news/browns-qb-deshaun-watson-to-undergo-season-ending-surgery-to-repair-injured-knee",
+        },
+      },
+      {
+        heading: "The rest of the injury report reached several contenders",
+        paragraphs: [
+          "Chicago called Frank’s Colston Loveland week to week with a knee injury. Jacksonville ruled Casey’s Parker Washington out for Week 12 and called him week to week with a shoulder injury. Miami then lost Casey’s Malik Washington to a torn ACL and placed him on injured reserve Tuesday.",
+          "The damage did not prevent Frank from reaching 156.52 or Casey from reaching 217.04, but December has begun removing depth from two playoff rosters one body part at a time. The postseason bracket is nearly formed. The healthy lineup inside it remains a more ambitious project.",
+        ],
+        source: {
+          label: "NFL.com — November 27–30 injury news",
+          href: "https://www.nfl.com/news/series/nfl-news-roundup",
+        },
+      },
+      {
+        heading:
+          "Week 13 outlook: the division tie and the final berth move together",
+        paragraphs: [
+          "Week 13 runs Thursday, December 3 through Monday, December 7, in Central time. All six league matchups were 0.00-0.00 Wednesday morning.",
+        ],
+        bullets: [
+          "Rabbit Walrus (9-3) vs. Sweet Tooth (9-3) — the game of the week is also the First Class race. Casey owns the enormous Points For advantage; Tommy can take the clean one-game lead with one week remaining.",
+          "Dixienormous (6-6) vs. 5™ (4-8) — Keller controls the sixth seed. Kevin needs the upset to remain attached to the race and would drag Keller back toward every 4-8 team in the league.",
+          "SNAFU (5-7) vs. Sugar Tits (1-11) — John can reach six wins and owns the Points For advantage over every current bubble rival. Josh just scored 198.14, so the presumed rescue game has recently acquired teeth.",
+          "Because Casey Said So (8-4) vs. Warren’s Moon Pies (10-2) — Frank must win to preserve any realistic chance at Level 11. Jason can reduce the division race to tiebreaker arithmetic with a victory.",
+          "Skip’s Picks (8-4) vs. Badkittens (4-8) — Brandon has clinched the division. Brittany needs a second straight win and help everywhere else to keep the wild-card path open.",
+          "Warren’s World (4-8) vs. Austin’s Finest (4-8) — one desperate team gets to remain mathematically interesting. The other gets an early tour of the Toilet Bowl lobby.",
+        ],
+      },
+      {
+        heading: "The Week 12 awards",
+        bullets: [
+          "Week’s High Score: Jason, whose 230.62 came with 26 points from San Francisco left unused.",
+          "Individual Detonation: Jahmyr Gibbs, for scoring 72.45 and briefly becoming a complete fantasy roster.",
+          "Cruel Competence: Josh, for finally scoring 198.14 and drawing the only opponent above 214.",
+          "Bubble Theft: Keller, for beating Frank by 7.62 and taking sole possession of the sixth seed.",
+          "Division Secured: Brandon, who scored 212.12 and clinched What’s Your Name Again? by more points than the occasion required.",
+          "Losing Streak Euthanasia: Brittany, for ending six straight losses with 163.16.",
+        ],
+        paragraphs: [
+          "Week 12 produced four teams above 210, a 198-point loser, a 72-point running back and one newly clinched division. Week 13 now places Casey and Tommy directly across from each other, puts Keller’s sixth seed in Kevin’s hands and offers John the dangerous luxury of facing a one-win team that finally remembered where the end zone is.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "2026-tommy-pickens-coleman-breece-deadline",
     issue: "2026 Week 11 Recap + Week 12 Outlook",
     publishedAt: "2026-11-25T16:10:00.000Z",
-    title: "Tommy Won With Pickens, Then Traded Him for the 48 Points Josh Benched.",
+    title:
+      "Tommy Won With Pickens, Then Traded Him for the 48 Points Josh Benched.",
     dek: "Sweet Tooth bought Breece Hall and Jonah Coleman at the deadline, Brandon handed Jason his second loss, and Josh turned 69.04 into performance art.",
     readTime: "11 min read",
     tags: [
@@ -25,7 +153,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "Sweet Tooth also bought Breece Hall because one deadline trade lacked calories",
+        heading:
+          "Sweet Tooth also bought Breece Hall because one deadline trade lacked calories",
         paragraphs: [
           "The Pickens deal completed in the same 1:23 a.m. CST processing run as Tommy’s trade with Wesley. Sweet Tooth received Breece Hall. Warren’s World received Kyle Monangai and the 2027 second-round pick that originally belonged to Brandon.",
           "Hall scored 25.00 in Wesley’s starting lineup during a 145.05-137.36 win over John. Brock Purdy added 29.80, Chicago’s defense 26.50 and Tetairoa McMillan 19.10 as Warren’s World improved to 4-7. Tommy acquired a player who had just helped beat the manager currently standing on the wild-card line.",
@@ -33,7 +162,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "Brandon handed Jason his second loss and kept the division under glass",
+        heading:
+          "Brandon handed Jason his second loss and kept the division under glass",
         paragraphs: [
           "Brandon beat Jason 186.84 to 170.96 behind 39.75 from Chuba Hubbard, 26.20 from Chris Olave, 23.25 from Tony Pollard and 21.00 from Denver’s defense. Skip’s Picks improved to 7-4 and maintained a three-game lead in What’s Your Name Again? with three games remaining.",
           "Jason received 31.11 from Jared Goff, 30.50 from Houston’s defense and 28.60 from Javonte Williams. Warren’s Moon Pies fell to 9-2, still the league’s best record, while Deebo Samuel’s 11.05 and San Francisco’s 24.00 watched from the bench. The lineup was not disastrous. Brandon was simply louder.",
@@ -45,7 +175,8 @@ export const weeklyColumns = [
         },
       },
       {
-        heading: "Kevin led the league; Frank buried Josh; Casey kept stacking wins",
+        heading:
+          "Kevin led the league; Frank buried Josh; Casey kept stacking wins",
         bullets: [
           "Kevin 188.01, Dustin 131.36 — Ashton Jeanty scored 36.65, David Montgomery 28.90, Buffalo’s defense 23.00, Jayden Daniels 22.36 and Jameson Williams 22.30. The week’s highest score moved 5™ to 4-7 and handed Austin’s Finest a third straight loss.",
           "Frank 170.78, Josh 69.04 — CeeDee Lamb scored 37.20 and Emmett Johnson 37.05 as Because Casey Said So improved to 8-3. Josh started Joe Milton for 6.19 and Jordan Mason for 7.45 while Coleman’s 47.90 remained safely beyond the reach of victory.",
@@ -54,7 +185,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "The playoff line now has two 5-6 teams and one enormous points gap",
+        heading:
+          "The playoff line now has two 5-6 teams and one enormous points gap",
         paragraphs: [
           "First Class remains Casey and Tommy at 8-3, with Rabbit Walrus ahead 2,090.56 to 1,913.54 in Points For. John is 5-6 and Josh is 1-10. Level 11 has Jason at 9-2, Frank at 8-3, Keller at 5-6 and Kevin at 4-7. What’s Your Name Again? has Brandon at 7-4, Wesley and Dustin at 4-7, and Brittany at 3-8.",
           "If the season ended now, Jason, Casey and Brandon would take the division berths. Tommy and Frank would own the first two wild cards. John would take the sixth spot over Keller because SNAFU has scored 1,762.41 points to Dixienormous’ 1,410.37, a 352.04-point head start in the constitution’s first tiebreaker.",
@@ -82,7 +214,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "The rest of the wire prepared for quarterbacks, defenses and Thanksgiving",
+        heading:
+          "The rest of the wire prepared for quarterbacks, defenses and Thanksgiving",
         bullets: [
           "Thursday, November 19 — Josh added Jalon Daniels. Brittany added Gavin Bartholomew.",
           "Sunday, November 22 — Josh replaced Daniels with Joe Milton, then added Joey Slye and dropped Washington’s defense. Jason dropped Marquise Brown. Brandon added Marvin Mims Jr. and dropped Jimmy Garoppolo.",
@@ -93,7 +226,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "The NFL replaced one quarterback, released one receiver and suspended one runner",
+        heading:
+          "The NFL replaced one quarterback, released one receiver and suspended one runner",
         paragraphs: [
           "Indianapolis waived Daniel Jones and named Anthony Richardson its starter. Jones, rostered by Kevin, cleared waivers Monday and became a free agent. San Francisco released Brandon Aiyuk after a relationship that had kept him away from an NFL game since October 2024; Aiyuk cleared waivers and remains on Frank’s fantasy roster while Washington considers a visit.",
           "Justin Herbert entered the concussion protocol after Sunday’s loss to the Jets, placing Casey’s quarterback depth under a short-week warning. Baltimore evaluated Brittany’s Derrick Henry for a concussion, although Henry said afterward that he felt fine.",
@@ -138,7 +272,8 @@ export const weeklyColumns = [
     slug: "2026-brandon-229-geno-lamar-trade-week",
     issue: "2026 Week 10 Recap + Week 11 Outlook",
     publishedAt: "2026-11-18T16:15:00.000Z",
-    title: "Brandon Scored 229, Bought Geno, and Traded Lamar Before Breakfast.",
+    title:
+      "Brandon Scored 229, Bought Geno, and Traded Lamar Before Breakfast.",
     dek: "Skip’s Picks turned one enormous Sunday into a four-day quarterback fever dream, Casey reached 258.49, and Josh countered with 50.90.",
     readTime: "11 min read",
     tags: [
@@ -176,7 +311,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "Jason reached 9-1, Keller reached .500, and Josh reached 50.90",
+        heading:
+          "Jason reached 9-1, Keller reached .500, and Josh reached 50.90",
         bullets: [
           "Jason 185.22, Dustin 151.39 — Jared Goff scored 34.67, Amon-Ra St. Brown 28.80, Bhayshul Tuten 27.80 and Nico Collins 24.40. Warren’s Moon Pies reached 9-1. Dustin received 30.80 from Chase Brown and 30.19 from Josh Allen, but Austin’s Finest slipped to 4-6.",
           "Keller 155.61, Josh 50.90 — Joe Burrow scored 51.41, Blake Corum 32.15 and Seth McGowan 19.75 as Dixienormous improved to 5-5. Josh’s entire lineup lost to Burrow by 0.51. Sugar Tits fell to 1-9 with one starter above 10 points, which is less an offense than a Drew Lock monologue.",
@@ -308,12 +444,19 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "What Are the Odds?: A Completely Scientific Way to Ruin Your Wednesday",
+        heading:
+          "What Are the Odds?: A Completely Scientific Way to Ruin Your Wednesday",
         paragraphs: [
           "Five games left, six playoff spots. How good are your odds, and who do you still have to get through? The table ranks all 12 teams from the easiest remaining schedule to the toughest, based on how much their opponents have scored per game. Next to that is each team’s shot at getting in, whether it’s by winning the division or grabbing one of the three wild cards.",
         ],
         table: {
-          headers: ["SOS Rank", "Team", "Record", "Opponent PPG", "Playoff Odds"],
+          headers: [
+            "SOS Rank",
+            "Team",
+            "Record",
+            "Opponent PPG",
+            "Playoff Odds",
+          ],
           rows: [
             ["1", "Rabbit Walrus", "6-3", "145.51", "99.9%"],
             ["2", "Because Casey Said So", "7-2", "146.88", "99.6%"],
@@ -352,7 +495,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "The NFL deadline moved four league players and the injury list took three more",
+        heading:
+          "The NFL deadline moved four league players and the injury list took three more",
         paragraphs: [
           "Minnesota reacquired Kirk Cousins from Las Vegas for a 2027 third-round pick, giving Dustin's quarterback a reunion with Justin Jefferson and Jordan Addison. Kansas City acquired Brandon's Josh Downs from Indianapolis, while San Francisco acquired Casey's Keenan Allen for a 2027 sixth. Baltimore acquired Brittany's Jacoby Brissett from Arizona and plans to start him Monday while Lamar Jackson remains on injured reserve.",
           "Casey's 41.50-point Week 9 performance from Puka Nacua came with a bill: the Rams expect to place him on injured reserve with turf toe and sprains to both the MCL and PCL. Arizona placed Minshew and Brittany's Michael Wilson on injured reserve Tuesday. Minshew's torn UCL ended his season; Wilson played through a fractured neck before tests ended his season as well.",
@@ -415,7 +559,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "Frank lost by 55.96 with a 0.49-point win sitting inside the roster",
+        heading:
+          "Frank lost by 55.96 with a 0.49-point win sitting inside the roster",
         paragraphs: [
           "Dustin beat Frank 171.96 to 116.00, but Frank's legal maximum was 172.45. The winning lineup existed. It would have cleared Dustin by 0.49. It simply never reached the field.",
           "Emmett Johnson scored 37.75, Mike Gesicki 17.60, Kyle Williams 14.30 and Stefon Diggs 12.80 on Frank's bench. Pittsburgh's defense contributed 32.50 and Kenneth Walker added 17.65 to the starters, but the lineup finished at 67.27 percent accuracy with 56.45 points unused. This was not a narrow loss that looked inevitable afterward. This was a narrow win wearing a 56-point fake mustache.",
@@ -423,7 +568,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "Jason reached 7-1 by giving the week's second-best score nothing",
+        heading:
+          "Jason reached 7-1 by giving the week's second-best score nothing",
         paragraphs: [
           "Jason beat Casey 196.12 to 174.85 in Week 8's highest-scoring matchup. Bhayshul Tuten scored 40.90, D'Andre Swift 34.65, Jordan Love 31.52, Washington's defense 25.50 and Trey McBride 20.20. Jason moved to 7-1, owns the league's best record and has won seven straight since opening day.",
           "Casey's 174.85 was the second-highest score of the week and would have beaten every manager except Jason. Ja'Marr Chase scored 38.10, Jahmyr Gibbs 37.55, Kyler Murray 26.10 and Puka Nacua 25.00. The reward was a third loss and the familiar educational experience of learning that points are only useful when the schedule permits them to be.",
@@ -431,7 +577,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "Brandon won without a quarterback; John survived the one on his bench",
+        heading:
+          "Brandon won without a quarterback; John survived the one on his bench",
         bullets: [
           "Brandon 152.05, Keller 137.73 — Lamar Jackson left on his first snap and scored zero, but Tony Pollard erupted for 45.95, Chuba Hubbard scored 31.40 and New England's defense added 18.00. Drake Maye's 33.56 watched from Brandon's bench. Keller received 57.53 from Joe Burrow and still fell to 3-5.",
           "Tommy 154.75, Wesley 143.05 — Bucky Irving scored 35.75, Jaxon Smith-Njigba 33.80, Dak Prescott 23.45 and Dalton Kincaid 19.60 as Tommy reached 5-3. Wesley chose Trevor Lawrence's 25.65 over newly acquired Sam Darnold's 25.22, winning the quarterback decision by 0.43 and losing the game by 11.70.",
@@ -439,7 +586,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "The standings have a 7-1 leader, two 5-3 traffic jams and one survivor",
+        heading:
+          "The standings have a 7-1 leader, two 5-3 traffic jams and one survivor",
         paragraphs: [
           "First Class has Casey and Tommy at 5-3, with Casey ahead 1,418.30 to 1,373.22 in points. John is 4-4, and Josh is 1-7 after finally removing the zero from his record. What's Your Name Again? belongs to Brandon at 5-3, followed by Dustin at 4-4, Brittany at 3-5 and Wesley at 2-6.",
           "Level 11 remains the league's sharpest division. Jason is 7-1, Frank is 6-2, and Kevin and Keller are 3-5. Kevin holds the points edge between the 3-5 teams, 1,290.88 to 1,005.92. Jason and Frank are still the league's only teams above five wins, although Frank's two-game skid has turned a shared summit into Jason's private office.",
@@ -447,7 +595,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "Brandon bought Arizona's new starter before Wednesday breakfast",
+        heading:
+          "Brandon bought Arizona's new starter before Wednesday breakfast",
         paragraphs: [
           "Arizona promoted Gardner Minshew to starting quarterback Monday after he replaced Jacoby Brissett and led four straight touchdown drives in an overtime comeback against Dallas. Brandon responded Wednesday by spending $5 on Minshew and releasing Tyreek Hill. Two days after Lamar Jackson's thumb injury erased Brandon's Week 8 quarterback score, a newly minted NFL starter arrived on the waiver wire wearing a five-dollar receipt.",
           "Brandon also paid $4 for Greg Dulcich, beating Wesley's $2 claim, and released Tommy Tremble earlier in the window. Tommy added kicker Drew Stevens for zero dollars and dropped Tyler Loop. Casey added Josh Cameron for Isaiah Williams and Elijah Mitchell for Efton Chism III. Keller added Dallas' defense. Jason released Jacob Saylors, and Kevin released Dameon Pierce.",
@@ -496,8 +645,7 @@ export const weeklyColumns = [
     slug: "2026-brandon-206-wesley-benches-darnold",
     issue: "2026 Week 7 Recap + Week 8 Outlook",
     publishedAt: "2026-10-28T15:08:12.000Z",
-    title:
-      "Brandon Needed 206. Wesley Traded Stroud and Benched Darnold.",
+    title: "Brandon Needed 206. Wesley Traded Stroud and Benched Darnold.",
     dek: "Brandon survived a 404-point shootout, Jason and Frank reached 6-1, and Wesley sent Stroud for Darnold plus Casey's 2028 second—then stored Darnold on the bench.",
     readTime: "11 min read",
     tags: [
@@ -520,7 +668,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "Casey and Wesley changed quarterbacks; only one entered a lineup",
+        heading:
+          "Casey and Wesley changed quarterbacks; only one entered a lineup",
         paragraphs: [
           "The week's only trade processed Thursday, October 22 at 10:00 p.m. Central. Casey received C.J. Stroud. Wesley received Sam Darnold and Casey's original 2028 second-round pick.",
           "Stroud immediately started for Casey and scored 23.22 in a 157.87-135.68 win over Keller. Darnold scored 18.48 from Wesley's bench while Brock Purdy supplied 16.22 in a 169.52-125.22 loss to Kevin. Darnold's 2.26-point edge was not rescuing a 44.30-point loss. It did, however, give Wesley's newest quarterback an excellent view of it.",
@@ -546,7 +695,8 @@ export const weeklyColumns = [
         ],
       },
       {
-        heading: "The standings now have two 6-1 teams and one 0-7 warning label",
+        heading:
+          "The standings now have two 6-1 teams and one 0-7 warning label",
         paragraphs: [
           "First Class has Casey at 5-2, Tommy at 4-3, John at 3-4 and Josh at 0-7. What's Your Name Again? has Brandon at 4-3, Dustin and Brittany at 3-4, and Wesley at 2-5. Level 11 has Jason and Frank at 6-1, with Jason ahead 1,241.25 to 1,161.94 in points, followed by Kevin and Keller at 3-4.",
           "Brandon leads the league with 1,332.13 points. Casey is second at 1,244.45, Jason third at 1,241.25 and Tommy fourth at 1,218.47. Brandon has also faced a league-high 1,326.70 points, which explains why the scoring leader owns four wins instead of a parade. Jason has faced only 965.63, the league's lowest total. Josh's 621.23 points are 246.96 below Keller, the next-lowest team, because the basement has apparently added a sub-basement.",
@@ -618,8 +768,7 @@ export const weeklyColumns = [
     ],
     sections: [
       {
-        heading:
-          "Love cleared Sunday morning, and Jason used him immediately",
+        heading: "Love cleared Sunday morning, and Jason used him immediately",
         paragraphs: [
           "The Jordan Love trade completed Sunday, October 18 at 10:11 a.m. Central after leadership approved expedited processing ahead of kickoff. Jason received Love; John received Jason's original 2027 first-round pick. Love then entered Jason's lineup and scored 24.04 points in a 156.09-108.01 win over Wesley. Some trades require patience. This one required everybody to find the correct button before lunch.",
           "The game-day reminder is simple: Section 2.2 allows League Leadership or the League Representative to expedite review and approve or veto a trade when kickoff timing makes it urgent. If a deal needs to go through before a player's game, contact leadership so it can be reviewed in time. Jason and John's deal received that approval and processed before kickoff.",
