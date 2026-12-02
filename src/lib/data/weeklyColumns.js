@@ -33,7 +33,7 @@ export const weeklyColumns = [
       {
         heading: "Gibbs scored 72.45 and made 217 feel economical",
         paragraphs: [
-          "Casey beat John 217.04 to 154.46 behind Jahmyr Gibbs’ 72.45, Bijan Robinson’s 40.05, C.J. Stroud’s 30.39 and Washington’s 26.50. Gibbs alone outscored three Week 11 lineups and came within 10 points of half of John’s entire Week 12 total.",
+          "Casey beat John 217.04 to 154.46 behind Jahmyr Gibbs’ 72.45, Bijan Robinson’s 40.05, C.J. Stroud’s 30.39 and Washington’s 26.50. Gibbs alone nearly matched Josh’s entire 69.04 from Week 11 and came within 10 points of half of John’s entire Week 12 total.",
           "John received 45.15 from Jonathan Taylor, 30.36 from Bryce Young and 19.50 from Kyren Williams, but SNAFU fell to 5-7. Rabbit Walrus improved to 9-3 and kept a 179.81-point lead over Tommy in the First Class tiebreaker. The division race remains tied in the standings and deeply untied everywhere else.",
         ],
       },
