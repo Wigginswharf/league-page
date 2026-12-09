@@ -5,12 +5,13 @@ export const weeklyColumns = [
     publishedAt: "2026-12-09T16:00:00.000Z",
     title: "One Chair Left: Keller Has It, John Has the Tiebreaker.",
     dek: "Casey beat Tommy for control of First Class, Jason clinched Level 11, and the final playoff berth became a two-man argument with one week left.",
-    readTime: "10 min read",
+    readTime: "11 min read",
     tags: [
       "Week 13",
       "Week 14 Outlook",
       "Results",
       "Standings",
+      "Toilet Bowl",
       "Transactions",
       "NFL News",
     ],
@@ -55,11 +56,11 @@ export const weeklyColumns = [
       },
       {
         heading:
-          "Five teams are safely in; everybody but Keller and John is done arguing",
+          "Five teams are safely in; everybody else still has 1.13 to fight over",
         paragraphs: [
           "Jason, Casey, Tommy, Frank and Brandon have secured playoff berths. Jason has clinched Level 11, Brandon has clinched What’s Your Name Again?, and Casey controls First Class. Tommy and Frank are guaranteed wild cards if they do not win their divisions.",
-          "Keller is 7-6 and John is 6-7. Wesley and Brittany are 5-8; Dustin and Kevin are 4-9; Josh is 1-12. Even a sixth win cannot catch Keller’s current seven, so four more teams joined Josh outside the championship bracket. Their remaining work concerns seeding, pride and whichever form of postseason indignity the Toilet Bowl has prepared.",
-          "Week 14 therefore has two genuine decisions: Casey or Tommy for First Class, and Keller or John for the last berth. Everything else is positioning and the ancient fantasy tradition of ruining someone else’s afternoon.",
+          "Keller is 7-6 and John is 6-7. Wesley and Brittany are 5-8; Dustin and Kevin are 4-9; Josh is 1-12. Even a sixth win cannot catch Keller’s current seven, so four more teams joined Josh outside the championship bracket. That does not make their postseason decorative. It puts them in the Toilet Bowl, where the winner earns the untradeable 1.13 consolation compensatory pick in the 2027 rookie draft.",
+          "The last team eliminated between Keller and John will join that field. Whoever survives it gets a bonus first-round rookie pick that cannot be sold, packaged or panic-traded before the draft; the Toilet Bowl champion has to use it. Week 14 still decides Casey or Tommy for First Class and Keller or John for the final championship berth, but the other side of the bracket has a real prize waiting after 1.12.",
         ],
         source: {
           label: "League Constitution — Sections 5.1 and 5.2",
