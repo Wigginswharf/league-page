@@ -1,5 +1,140 @@
 export const weeklyColumns = [
   {
+    slug: "2026-one-chair-keller-john-week-13",
+    issue: "2026 Week 13 Recap + Week 14 Outlook",
+    publishedAt: "2026-12-09T16:00:00.000Z",
+    title: "One Chair Left: Keller Has It, John Has the Tiebreaker.",
+    dek: "Casey beat Tommy for control of First Class, Jason clinched Level 11, and the final playoff berth became a two-man argument with one week left.",
+    readTime: "10 min read",
+    tags: [
+      "Week 13",
+      "Week 14 Outlook",
+      "Results",
+      "Standings",
+      "Transactions",
+      "NFL News",
+    ],
+    sections: [
+      {
+        heading: "Keller has the sixth seed; John has one last way to take it",
+        paragraphs: [
+          "Keller beat Kevin 141.29 to 92.40 behind 41.70 from Carnell Tate, 26.75 from Blake Corum and 18.60 from Seth McGowan. Dixienormous improved to 7-6, won its second straight game and kept both hands on the final playoff berth.",
+          "John beat Josh 139.20 to 125.70 because Justin Jefferson supplied 56.90 points and apparently objected to SNAFU’s season ending quietly. Bryce Young added 26.00 and George Kittle 15.80. John improved to 6-7 and kept the only remaining challenge alive.",
+          "The final-week equation is wonderfully rude. Keller clinches with a win or a John loss. John gets in only by beating Tommy while Keller loses to Jason. That would leave both teams 7-7, where John’s 2,056.07 Points For would crush Keller’s 1,715.80. Keller owns the chair. John owns a 340.27-point crowbar.",
+        ],
+        source: {
+          label: "League Constitution — Sections 5.1 and 5.2",
+          href: "/constitution#section-5",
+        },
+      },
+      {
+        heading:
+          "Casey won the head-to-head and left Tommy a 231-point problem",
+        paragraphs: [
+          "Casey beat Tommy 188.77 to 137.12 in the week’s highest-scoring performance. Ja’Marr Chase scored 36.20, Jahmyr Gibbs 29.75, Travis Etienne Jr. 24.65 and Ladd McConkey 24.20. Rabbit Walrus improved to 10-3 and moved one game clear atop First Class.",
+          "Tommy received 29.30 from Bucky Irving, 22.50 from Green Bay’s defense and 20.80 from Jonah Coleman. Caleb Williams scored 35.11 on the bench behind Baker Mayfield’s 13.42, but the switch still leaves Sweet Tooth nearly 30 points short. Breece Hall’s zero was less philosophical and more immediately harmful.",
+          "Casey clinches First Class by beating Josh or with a Tommy loss to John. If Casey loses and Tommy wins, both finish 10-4 and the division reaches Points For. Rabbit Walrus currently leads that tiebreaker 2,496.37 to 2,264.91, leaving Tommy one week to win, get help and erase 231.46 points. Technically alive has rarely looked this tired.",
+        ],
+      },
+      {
+        heading:
+          "Jason clinched Level 11 while Frank’s quarterback scored negative points",
+        paragraphs: [
+          "Jason beat Frank 143.31 to 92.70 and mathematically clinched Level 11. Zach Charbonnet scored 38.25, Jordan Love 37.66 and Trey McBride 12.40 as Warren’s Moon Pies improved to 11-2. The division that once looked like a two-team summit is now Jason’s property with one week remaining.",
+          "Frank started Michael Penix Jr. for minus-0.50 after Penix injured his left shoulder in the first quarter. CeeDee Lamb scored 23.90 and Pittsburgh’s defense 14.00, but Because Casey Said So failed to reach 100 for the first time this season and fell to 8-5. Penix has already been ruled out for Week 14, so the final regular-season lineup begins with a vacancy and a medical note.",
+        ],
+      },
+      {
+        heading:
+          "Wesley won with Sanders on the bench; Brittany beat the division champion",
+        bullets: [
+          "Wesley 182.73, Dustin 149.98 — Rome Odunze scored 42.90, Chicago’s defense 28.00, Tetairoa McMillan 23.40 and KC Concepcion Jr. 20.40. Shedeur Sanders scored 31.01 on the bench behind Sam Darnold’s 7.03. Warren’s World still won by 32.75 and improved to 5-8.",
+          "Brittany 164.50, Brandon 148.36 — Khalil Shakir scored 23.00, Rhamondre Stevenson 22.85, Patrick Mahomes 20.25 and Tampa Bay’s defense 17.50. Badkittens won a second straight game and moved to 5-8. Skip’s Picks fell to 8-5 but had already clinched What’s Your Name Again?.",
+          "Dustin received 40.05 from Saquon Barkley, 32.48 from Josh Allen and 30.30 from Christian Watson. Austin’s Finest still lost a fifth straight game and fell to 4-9.",
+        ],
+      },
+      {
+        heading:
+          "Five teams are safely in; everybody but Keller and John is done arguing",
+        paragraphs: [
+          "Jason, Casey, Tommy, Frank and Brandon have secured playoff berths. Jason has clinched Level 11, Brandon has clinched What’s Your Name Again?, and Casey controls First Class. Tommy and Frank are guaranteed wild cards if they do not win their divisions.",
+          "Keller is 7-6 and John is 6-7. Wesley and Brittany are 5-8; Dustin and Kevin are 4-9; Josh is 1-12. Even a sixth win cannot catch Keller’s current seven, so four more teams joined Josh outside the championship bracket. Their remaining work concerns seeding, pride and whichever form of postseason indignity the Toilet Bowl has prepared.",
+          "Week 14 therefore has two genuine decisions: Casey or Tommy for First Class, and Keller or John for the last berth. Everything else is positioning and the ancient fantasy tradition of ruining someone else’s afternoon.",
+        ],
+        source: {
+          label: "League Constitution — Sections 5.1 and 5.2",
+          href: "/constitution#section-5",
+        },
+      },
+      {
+        heading:
+          "The wire was all depth, kickers and one eleven-dollar running back",
+        bullets: [
+          "Thursday, December 3 — Wesley added Myles Price and dropped Eddy Pineiro on a zero-dollar waiver. Tommy spent $1 on Sam Roush. Keller added Jake Moody and dropped Harrison Butker.",
+          "Saturday, December 5 — Dustin dropped Brandon McManus.",
+          "Sunday, December 6 — Jason added Jam Miller. Casey added Andrei Iosivas and dropped Dominic Zvada. Brandon added Eddy Pineiro and dropped Marvin Mims Jr.",
+          "Wednesday, December 9 — Tommy spent $11 on Audric Estime and dropped Kendre Miller, then released Sam Roush. Casey spent his final dollar on Harrison Wallace III and dropped Roman Wilson. Brandon added Kedon Slovis for Spencer Rattler and Reggie Virgil for Kalif Raymond on zero-dollar waivers. Jason dropped Tez Johnson.",
+        ],
+        paragraphs: [
+          "No trade completed after the deadline, none remains in Sleeper’s normal processing period and the 32-entry traded-pick ledger is unchanged. The last regular-season waiver run produced useful depth, but no secret blockbuster emerged from behind the couch.",
+        ],
+      },
+      {
+        heading:
+          "Penix is out; Daniels escaped; Gibbs enters the finale day to day",
+        paragraphs: [
+          "Atlanta ruled Frank’s Michael Penix Jr. out for Week 14 with the left shoulder injury that produced his minus-0.50 against Jason. Andy Dalton is expected to start for Atlanta. Washington received better news on Kevin’s Jayden Daniels: his ankle MRI was clean, and the Commanders expect him to practice and play Sunday barring a setback after he scored 0.15 in Kevin’s loss.",
+          "Detroit called Casey’s Jahmyr Gibbs day to day with a low ankle sprain and may hold him out against Tennessee. Gibbs still scored 29.75 before leaving, but his availability now hangs over the final First Class matchup. Miami called Brandon’s Ollie Gordon II day to day after an ankle injury, while Buffalo made Brittany’s Keon Coleman inactive for disciplinary reasons in Week 13.",
+        ],
+        source: {
+          label: "NFL.com — December 7 injury roundup",
+          href: "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-7",
+        },
+      },
+      {
+        heading:
+          "Dobbins found Jacksonville, Mixon found Seattle and two rostered rookies found injured reserve",
+        paragraphs: [
+          "Jacksonville signed Dustin’s J.K. Dobbins to a one-year contract after Denver released him December 2. Seattle signed Josh’s Joe Mixon to its practice squad; the two-time Pro Bowler has not played since the 2024 season, but Sugar Tits has little reason to object to unexpected signs of life.",
+          "Tennessee placed Casey’s Chimere Dike on injured reserve December 5, and Tampa Bay placed Wesley’s Kenny Gainwell on injured reserve December 2. The names are not carrying Week 14 lineups, but dynasty benches do not stop accumulating medical paperwork merely because the regular season is almost over.",
+        ],
+        source: {
+          label: "NFL.com — December transactions and league updates",
+          href: "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8",
+        },
+      },
+      {
+        heading:
+          "Week 14 outlook: Keller and John play two different games for one berth",
+        paragraphs: [
+          "Week 14 runs Thursday, December 10 through Monday, December 14, in Central time. All six league matchups were 0.00-0.00 Wednesday morning.",
+        ],
+        bullets: [
+          "Dixienormous (7-6) vs. Warren’s Moon Pies (11-2) — Keller clinches the final berth by beating the league’s best record. Jason has already clinched his division and now gets to decide whether Keller receives mercy.",
+          "SNAFU (6-7) vs. Sweet Tooth (9-4) — John must win and needs Jason to beat Keller. Tommy must win, needs Josh to beat Casey and needs to erase a 231.46-point deficit. This game contains two desperate plans and no independent control.",
+          "Rabbit Walrus (10-3) vs. Sugar Tits (1-12) — Casey clinches First Class with a win. Josh just followed his 198-point outburst with 125.70, so the schedule has returned to its usual programming.",
+          "Because Casey Said So (8-5) vs. 5™ (4-9) — Frank needs a quarterback after losing Penix. Kevin may get Daniels back after losing Week 13 with 0.15 from him.",
+          "Warren’s World (5-8) vs. Skip’s Picks (8-5) — Wesley has won two of three; Brandon has won three of four and already owns the division.",
+          "Badkittens (5-8) vs. Austin’s Finest (4-9) — Brittany has won two straight. Dustin has lost five straight. Momentum has selected a side and is no longer pretending neutrality.",
+        ],
+      },
+      {
+        heading: "The Week 13 awards",
+        bullets: [
+          "Last Chair Advantage: Keller, for reaching 7-6 and reducing the bubble to one pursuer.",
+          "Tiebreaker Crowbar: John, whose 340.27-point edge becomes decisive if he can force a tie.",
+          "Division Deed: Jason, for clinching Level 11 while holding Frank below 100.",
+          "Week’s High Score: Casey, whose 188.77 came in the matchup that mattered most to First Class.",
+          "Bench Insurance: Wesley, for leaving Shedeur Sanders’ 31.01 unused and winning by 32.75 anyway.",
+          "Quarterback Crime Scene: Frank, for receiving minus-0.50 from Penix and learning Monday that the vacancy continues.",
+        ],
+        paragraphs: [
+          "Week 13 clinched Jason’s division, gave Casey control of his, eliminated four more teams and reduced the final berth to Keller versus John across two separate games. One regular-season week remains. Keller needs one favorable result. John needs two. Tommy needs an act of mathematics. Josh needs GTA 6 to remain installed.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "2026-josh-198-still-lost-week-12",
     issue: "2026 Week 12 Recap + Week 13 Outlook",
     publishedAt: "2026-12-02T16:00:00.000Z",
