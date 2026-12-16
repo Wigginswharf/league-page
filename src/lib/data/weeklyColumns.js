@@ -5,7 +5,7 @@ export const weeklyColumns = [
     publishedAt: "2026-12-16T16:04:44.000Z",
     title: "Keller Lost by 99 and Made the Playoffs Anyway.",
     dek: "John scored 173 and still missed the bracket, Casey and Jason took the byes, and six other teams began chasing the untradeable 1.13.",
-    readTime: "11 min read",
+    readTime: "13 min read",
     tags: [
       "Week 14",
       "Week 15 Outlook",
@@ -27,6 +27,15 @@ export const weeklyColumns = [
           label: "League Constitution — Sections 5.1 and 5.2",
           href: "/constitution#section-5",
         },
+      },
+      {
+        heading: "Give the man his damn flowers: SNAFU’s five-year empire finally missed December",
+        paragraphs: [
+          "John’s elimination deserves more than a line beneath Keller’s backdoor berth. From 2021 through 2025, SNAFU reached five consecutive championship brackets—the longest playoff streak in the league’s recorded history. Frank’s four-year run from 2020 through 2023 is the next closest. For half a decade, John did not merely participate in the postseason. He occupied it.",
+          "The run reads like a franchise documentary: runner-up in 2021, runner-up again in 2022, champion in 2023, runner-up in 2024 and fourth place in 2025. That is four consecutive championship-game appearances, five straight final-four finishes and eight playoff victories. John did not win every title, just as the Patriots and Chiefs did not win every Super Bowl. He created the same exhausting expectation that every postseason would eventually require somebody to remove him.",
+          "Was 2026 bad luck? Some, but not enough to dismiss the result. SNAFU finished fifth in scoring at 2,229.20 points and faced the fifth-most points at 2,278.09. An all-play schedule would have left John exactly 77-77—roughly a 7-7 team—while league-median scoring produced the same 6-8 record he actually earned. The schedule may have taken one win. It did not steal an elite season. John finished 233.84 points behind the league’s fourth-highest scorer, a gap of nearly 17 points per week.",
+          "This is not an obituary. Justin Jefferson, Rashee Rice, Tee Higgins, Jonathan Taylor, Kyren Williams and Bo Nix leave enough foundation for another run. Travis Kelce, George Kittle, Davante Adams, Matthew Stafford and Darren Waller also make Father Time an unofficial co-manager. SNAFU is not dead; the automatic playoff reservation has simply expired. For the first time in five years, the empire looks mortal—and John now gets an offseason to decide whether that was a one-year interruption or the beginning of the handoff.",
+        ],
       },
       {
         heading: "Jason and Casey own the byes; everybody else starts cutting immediately",
