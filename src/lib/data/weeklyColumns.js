@@ -1,5 +1,137 @@
 export const weeklyColumns = [
   {
+    slug: "2026-keller-lost-by-99-made-playoffs-week-14",
+    issue: "2026 Week 14 Recap + Week 15 Playoff Outlook",
+    publishedAt: "2026-12-16T16:04:44.000Z",
+    title: "Keller Lost by 99 and Made the Playoffs Anyway.",
+    dek: "John scored 173 and still missed the bracket, Casey and Jason took the byes, and six other teams began chasing the untradeable 1.13.",
+    readTime: "11 min read",
+    tags: [
+      "Week 14",
+      "Week 15 Outlook",
+      "Playoffs",
+      "Toilet Bowl",
+      "Results",
+      "Transactions",
+      "NFL News",
+    ],
+    sections: [
+      {
+        heading: "Keller lost by 98.66 and kept the only chair that mattered",
+        paragraphs: [
+          "Jason beat Keller 195.19 to 96.53 behind 35.70 from Raheim Sanders, 34.24 from Jared Goff and 25.20 from Amon-Ra St. Brown. Dixienormous entered Week 14 needing either a win or a John loss. The win disappeared early, the lineup finished with minus-8.00 from its defense and kicker, and Keller spent the afternoon depending upon Tommy’s sense of civic duty.",
+          "Tommy delivered. Sweet Tooth beat John 198.13 to 173.13 behind 52.10 from Jaxon Smith-Njigba, 29.50 from Seattle’s defense and 25.93 from Caleb Williams. John received 44.23 from Bryce Young, 37.25 from Jonathan Taylor and 30.00 from Travis Kelce, but the exact 25-point loss ended SNAFU’s run at the championship bracket.",
+          "Keller finished 7-7 and claimed the sixth seed. John finished 6-8 with 416.87 more Points For and no tie to break. Dixienormous lost by almost 99, scored the week’s second-lowest total and advanced because the standings do not award style points. Sometimes the last chair is less a throne than an object everyone else failed to reach before the music stopped.",
+        ],
+        source: {
+          label: "League Constitution — Sections 5.1 and 5.2",
+          href: "/constitution#section-5",
+        },
+      },
+      {
+        heading: "Jason and Casey own the byes; everybody else starts cutting immediately",
+        paragraphs: [
+          "Jason finished 12-2 with the league’s best record and the No. 1 seed. Warren’s Moon Pies scored 195.19 while Baker Mayfield’s 39.74 and Jordan Love’s 38.28 sat behind Goff. That is not a quarterback controversy. It is three locked doors and a manager holding every key.",
+          "Casey beat Josh 141.36 to 80.66, finished 11-3 and clinched First Class plus the second bye. Jahmyr Gibbs was inactive, Justin Herbert scored 44.13 on the bench and C.J. Stroud supplied 18.46 in the lineup. Rabbit Walrus won by 60.70 anyway because Sugar Tits started one player above 14 points: Tommy Tremble, naturally, with 28.70.",
+          "Tommy finished 10-4 as the top wild card. Brandon won What’s Your Name Again? at 9-5, Frank took the second wild card at 8-6 and Keller took the last at 7-7. The regular season is over. Jason and Casey get a week to watch four other contenders discover whether roster depth is a real thing or something dynasty managers mention while losing.",
+        ],
+      },
+      {
+        heading: "Brandon, Dustin and Kevin treated the finale like a scoring contest",
+        bullets: [
+          "Brandon 209.00, Wesley 146.83 — Chuba Hubbard scored 54.25, Chris Olave 34.60, Drake London 33.60 and Tony Pollard 29.30. Skip’s Picks closed at 9-5 with the week’s highest total and now enters the playoffs with Trevor Lawrence in concussion protocol.",
+          "Dustin 204.79, Brittany 130.09 — Josh Allen scored 47.44, Zay Flowers 27.05, Chase Brown 26.25 and Jacksonville’s defense 22.50. Austin’s Finest ended a five-game losing streak with the week’s second-highest score, exactly when the standings stopped rewarding it and the Toilet Bowl started paying attention.",
+          "Kevin 188.56, Frank 105.53 — Jameson Williams scored 39.75, Jacory Croskey-Merritt 27.65, Matthew Golden 25.40 and Minnesota’s defense 24.00. Frank’s emergency addition of Spencer Rattler produced 39.78, but Because Casey Said So still lost by 83.03 and enters the playoffs on a three-game losing streak.",
+          "Casey 141.36, Josh 80.66 — Josh followed scores of 198.14 and 125.70 with 80.66. DeVonta Smith scored zero, Joe Milton scored 1.96 and Sugar Tits completed the regular season at 1-13, a record that contains both the correct number of wins and far too much supporting evidence.",
+        ],
+      },
+      {
+        heading: "The championship bracket begins with one concussion and one fresh escape",
+        paragraphs: [
+          "Week 15 opens with No. 3 Sweet Tooth against No. 6 Because Casey Said So and No. 4 Skip’s Picks against No. 5 Dixienormous. Jason and Casey await the two survivors in the semifinal round. Both matchups are single-week eliminations.",
+          "Tommy brings the league’s third-best record and a 198-point finale against Frank’s three-game skid. Brandon brings 209 points against a Keller team that just scored 96.53 and nevertheless received the only result it needed. The bracket has supplied two obvious favorites, which is usually how fantasy football identifies whom it intends to embarrass.",
+        ],
+        source: {
+          label: "League Constitution — Section 5.1",
+          href: "/constitution#section-5",
+        },
+      },
+      {
+        heading: "The Toilet Bowl begins its six-team chase for 1.13",
+        paragraphs: [
+          "The bottom six are not finished. The Toilet Bowl winner earns the untradeable 1.13 consolation compensatory pick in the 2027 rookie draft. The winner cannot sell it, package it or spend the offseason offering it to Tommy. That manager must use it.",
+          "John and Kevin receive first-round byes. Wesley faces Brittany, with the winner advancing to SNAFU. Josh faces Dustin, with the winner advancing to 5™. Austin’s Finest enters after scoring 204.79; Sugar Tits enters after scoring 80.66. On regular-season evidence, that is not a matchup so much as a product-liability warning. In an elimination bracket, it is still one bad Sunday from becoming hilarious.",
+          "Wesley and Brittany both finished 5-9, separated by only 10.69 Points For across fourteen games. Dustin and Kevin also finished 5-9, while John’s 6-8 gave him the best record outside the championship field. Six eliminated contenders still have a first-round asset to win. Nobody has been sentenced to three weeks of decorative football.",
+        ],
+        source: {
+          label: "League Constitution — Section 3.1",
+          href: "/constitution#section-3",
+        },
+      },
+      {
+        heading: "Frank found a quarterback; Brandon found another one before dawn",
+        bullets: [
+          "Thursday, December 10 — Frank added Spencer Rattler. Three days later, Rattler started and scored 39.78, accounting for 37.69 percent of Frank’s entire Week 14 total.",
+          "Saturday, December 12 — Keller dropped Austin Hooper before securing the final championship berth.",
+          "Sunday, December 13 — Casey added Jawhar Jordan and dropped Tai Felton.",
+          "Wednesday, December 16 — Brandon claimed Andy Dalton for zero dollars and dropped Eddy Pineiro. A separate zero-dollar Josh Williams claim failed because the transaction would have left Brandon over the roster limit; Williams was not acquired.",
+        ],
+        paragraphs: [
+          "No trade completed during the period, none remains in Sleeper’s normal processing period and the 32-entry traded-pick ledger is unchanged. The week’s wire was small, but Rattler went directly from free agency into a playoff team’s starting lineup and Dalton arrived just as Lawrence’s availability became uncertain.",
+        ],
+      },
+      {
+        heading: "Lawrence entered the protocol after Brandon’s biggest win",
+        paragraphs: [
+          "Jacksonville placed Trevor Lawrence in concussion protocol after Monday night’s win over Pittsburgh. Lawrence scored 11.65 in Brandon’s lineup before the postgame diagnosis. Liam Coen said Quinn Ewers would start against Houston if Lawrence cannot clear the protocol on the short week.",
+          "Brandon’s Wednesday Dalton claim now looks less like quarterback collecting and more like emergency planning. Skip’s Picks enters a single-elimination matchup with Keller after scoring 209.00, but its starter’s status will be decided by an independent medical process that does not care how attractive the matchup looked Tuesday morning.",
+        ],
+        source: {
+          label: "NFL.com — Trevor Lawrence enters concussion protocol",
+          href: "https://www.nfl.com/news/jaguars-qb-trevor-lawrence-placed-in-concussion-protocol-following-monday-night-win",
+        },
+      },
+      {
+        heading: "Kraft is done, Stafford is hurt and Dobbins came back swinging",
+        paragraphs: [
+          "Green Bay tight end Tucker Kraft, rostered by Casey, suffered a torn MCL that is expected to end his season and likely require surgery. John’s Matthew Stafford is playing through a UCL sprain in his throwing elbow and could need offseason surgery if it worsens. Stafford has not missed a game, but SNAFU’s Toilet Bowl bye now comes with a veteran quarterback and an elbow disclaimer.",
+          "Dustin received better news from J.K. Dobbins. One week after signing with Jacksonville, Dobbins debuted Monday, scored a touchdown and produced 12.95 fantasy points on Austin’s Finest’s bench. Dustin already enters the Toilet Bowl off 204.79. The formerly unemployed running back is now another option for the bracket that actually awards a draft pick.",
+          "Jahmyr Gibbs missed Week 14 with the ankle sprain that threatened Casey’s finale, while Puka Nacua’s three-game suspension ended Monday but he remains on injured reserve after knee surgery. The bye is useful. Rabbit Walrus may need every hour of it.",
+        ],
+        source: {
+          label: "NFL.com — December 14 league news roundup",
+          href: "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-14",
+        },
+      },
+      {
+        heading: "Week 15 outlook: eight teams play and four wait",
+        paragraphs: [
+          "Week 15 runs Thursday, December 17 through Monday, December 21, in Central time. All four active league matchups were 0.00-0.00 Wednesday morning. Jason, Casey, John and Kevin are on bracket byes.",
+        ],
+        bullets: [
+          "Sweet Tooth (10-4) vs. Because Casey Said So (8-6) — Tommy scored 198.13 to eliminate John’s last path. Frank has lost three straight but just found 39.78 points at quarterback. One advances to face a bye team; one begins arguing over fifth place.",
+          "Dixienormous (7-7) vs. Skip’s Picks (9-5) — Keller survived 96.53. Brandon arrives with 209.00 and a quarterback in concussion protocol. The favorite has the larger score, the better record and the fresh medical problem.",
+          "Warren’s World (5-9) vs. Badkittens (5-9) — only 10.69 season points separate them. Wesley has lost three straight; Brittany has won two of three. The winner gets John, who owns the best record and most Points For in the Toilet Bowl field.",
+          "Sugar Tits (1-13) vs. Austin’s Finest (5-9) — Dustin outscored Josh by 124.13 in Week 14. The winner advances to Kevin and remains alive for 1.13. The loser gets three months to explain how a one-win team or a five-game skid became the final answer.",
+        ],
+      },
+      {
+        heading: "The Week 14 awards",
+        bullets: [
+          "Backdoor Berth: Keller, for losing by 98.66 and receiving exactly the help he needed from Tommy.",
+          "Cruelest 173: John, whose excellent finale was 25 points short and one win away from making 416.87 Points For decisive.",
+          "Top Seed: Jason, for finishing 12-2 and scoring 195.19 while two 38-point quarterbacks watched from the bench.",
+          "Finale High Score: Brandon, whose 209.00 came immediately before Lawrence entered concussion protocol.",
+          "Wrong Bracket, Right Time: Dustin, for ending a five-game skid with 204.79 and becoming the most terrifying first-round Toilet Bowl team.",
+          "Emergency Start of the Week: Frank, for signing Rattler and receiving 39.78 before the rest of the lineup produced 65.75.",
+        ],
+        paragraphs: [
+          "The regular season ended with Keller losing his way into the playoffs, John scoring his way out, Brandon and Dustin crossing 200, and Josh returning to 80. Six teams now chase the championship. Six more chase the untradeable 1.13. Everybody still has something worth winning, which means everybody still has a fresh opportunity to make this much funnier than it needs to be.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "2026-one-chair-keller-john-week-13",
     issue: "2026 Week 13 Recap + Week 14 Outlook",
     publishedAt: "2026-12-09T16:00:00.000Z",
