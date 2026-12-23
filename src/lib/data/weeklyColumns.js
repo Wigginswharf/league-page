@@ -57,7 +57,7 @@ export const weeklyColumns = [
           "Austin’s Finest 196.99, Sugar Tits 123.10 — Dustin won by 73.89 and advanced to face Kevin for the other place in the 1.13 final.",
         ],
         paragraphs: [
-          "Frank and Keller move to the championship bracket’s fifth-place game. Brittany and Josh move to the Toilet Bowl’s fifth-place game. Elimination ended four title paths, not four schedules.",
+          "Frank and Keller move to the championship bracket’s fifth-place game, where the winner earns the higher position in the 2027 rookie draft. Brittany and Josh move to the Toilet Bowl’s fifth-place game. Elimination ended four title paths, not four schedules.",
         ],
       },
       {
@@ -106,7 +106,7 @@ export const weeklyColumns = [
           "Rabbit Walrus (11-3) vs. Skip’s Picks (9-5) — Brandon has scored 423.09 across the last two weeks. Casey brings Gibbs into the semifinal and now has to solve the hottest team in the bracket while monitoring Bijan Robinson.",
           "SNAFU (6-8) vs. Warren’s World (5-9) — John’s five-year championship-bracket streak ended, but 1.13 remains available. Wesley just scored 200.88 and arrives carrying the only 200-point total on this side of the bracket.",
           "5™ (5-9) vs. Austin’s Finest (5-9) — Kevin had the bye and a new starting quarterback emerge in Daniel Jones. Dustin has scored 401.78 over two weeks and may have to replace Chase Brown.",
-          "Because Casey Said So (8-6) vs. Dixienormous (7-7) — Frank and Keller play for fifth place after first-round exits that were less humiliating than the margins suggest.",
+          "Because Casey Said So (8-6) vs. Dixienormous (7-7) — Frank and Keller play for fifth place and the higher 2027 rookie-draft pick. The championship is gone; the reward for winning this game is not.",
           "Badkittens (5-9) vs. Sugar Tits (1-13) — Brittany and Josh play for fifth in the Toilet Bowl. The 1.13 chase is over for both; the opportunity to avoid one final loss is not.",
         ],
       },
