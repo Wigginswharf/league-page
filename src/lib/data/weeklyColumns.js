@@ -21,7 +21,7 @@ export const weeklyColumns = [
         paragraphs: [
           "Skip’s Picks beat Dixienormous 214.09 to 149.98, the highest score in either bracket and Brandon’s second consecutive week at 209 or better. Christian McCaffrey scored 41.95, Chuba Hubbard 37.75, Tony Pollard 31.05, Chris Olave 29.40 and Mike Evans 23.60. Drake London contributed zero after leaving with a concussion. Brandon still reached 199.09 before the Broncos defense and Brandon Aubrey supplied the final 15.",
           "Keller did not collapse. Blake Corum scored 37.15, Joe Burrow 26.13, New Orleans’ defense 25.50 and three more starters reached double figures. His 149.98 was the highest score among the four first-round losers—11.19 more than Frank, 3.22 more than Brittany and 26.88 more than Josh. It would not have beaten Tommy or either advancing team from the Toilet Bowl. Keller simply drew the opponent capable of treating 150 like an opening bid.",
-          "His reward is a semifinal against No. 2 seed Rabbit Walrus. Brandon arrives carrying 423.09 points over two weeks, which is less a résumé than a threat.",
+          "Brandon’s reward is a semifinal against No. 2 seed Rabbit Walrus. He arrives carrying 423.09 points over two weeks, which is less a résumé than a threat.",
         ],
       },
       {
