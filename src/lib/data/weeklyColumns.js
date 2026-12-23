@@ -20,15 +20,15 @@ export const weeklyColumns = [
         heading: "Brandon scored 214 and made Casey’s bye feel considerably shorter",
         paragraphs: [
           "Skip’s Picks beat Dixienormous 214.09 to 149.98, the highest score in either bracket and Brandon’s second consecutive week at 209 or better. Christian McCaffrey scored 41.95, Chuba Hubbard 37.75, Tony Pollard 31.05, Chris Olave 29.40 and Mike Evans 23.60. Drake London contributed zero after leaving with a concussion. Brandon still reached 199.09 before the Broncos defense and Brandon Aubrey supplied the final 15.",
-          "Keller did not collapse. Blake Corum scored 37.15, Joe Burrow 26.13, New Orleans’ defense 25.50 and three more starters reached double figures. That lineup would have beaten Frank, Josh, Brittany, Casey’s idle total and Jason’s idle total. It happened to draw the one opponent capable of treating 150 like an opening bid.",
-          "The reward is Rabbit Walrus, the No. 2 seed, in the semifinal. Casey spent the bye watching Jahmyr Gibbs score 49.70 from a bench slot that had no bracket consequence. The slot matters again now. So does Brandon’s little 423.09-point two-week warning shot.",
+          "Keller did not collapse. Blake Corum scored 37.15, Joe Burrow 26.13, New Orleans’ defense 25.50 and three more starters reached double figures. That lineup would have won three of the other active bracket games. It happened to draw the one opponent capable of treating 150 like an opening bid.",
+          "The reward is Rabbit Walrus, the No. 2 seed, in the semifinal. So is Brandon’s little 423.09-point two-week warning shot.",
         ],
       },
       {
         heading: "Tommy ended Frank’s run without needing Dak Prescott",
         paragraphs: [
           "Sweet Tooth beat Because Casey Said So 174.49 to 138.79 behind 38.89 from Caleb Williams, 26.55 from Sean Tucker and at least 20 points from Luther Burden III, Pat Bryant and Jonah Coleman. Dak Prescott scored 28.79 on Tommy’s bench. Audric Estime scored 28.55 there too. Depth is especially charming when the starters have already won by 35.70.",
-          "Frank received 38.05 from Kenneth Walker III and 32.70 from Cam Skattebo, but Mike Gesicki, Omar Cooper Jr. and Denzel Boston combined for five points. Because Casey Said So entered the playoffs on a three-game losing streak and leaves after a fourth. Tommy advances to face No. 1 seed Warren’s Moon Pies, whose bye-week lineup totaled 147.00 without affecting the bracket.",
+          "Frank received 38.05 from Kenneth Walker III and 32.70 from Cam Skattebo, but Mike Gesicki, Omar Cooper Jr. and Denzel Boston combined for five points. Because Casey Said So entered the playoffs on a three-game losing streak and leaves after a fourth. Tommy advances to face No. 1 seed Warren’s Moon Pies.",
           "The championship field is down to Jason, Casey, Tommy and Brandon. Jason and Casey earned the week off. Tommy and Brandon earned the right to remove it from them.",
         ],
         source: {
@@ -103,7 +103,7 @@ export const weeklyColumns = [
         ],
         bullets: [
           "Warren’s Moon Pies (12-2) vs. Sweet Tooth (10-4) — Jason owns the No. 1 seed and the league’s best record. Tommy arrives with 174.49, a healthy Dak Prescott decision and five Week 15 starters above 20 points.",
-          "Rabbit Walrus (11-3) vs. Skip’s Picks (9-5) — Brandon has scored 423.09 across the last two weeks. Casey gets Gibbs back into a meaningful lineup and now has to solve the hottest team in the bracket while monitoring Bijan Robinson.",
+          "Rabbit Walrus (11-3) vs. Skip’s Picks (9-5) — Brandon has scored 423.09 across the last two weeks. Casey brings Gibbs into the semifinal and now has to solve the hottest team in the bracket while monitoring Bijan Robinson.",
           "SNAFU (6-8) vs. Warren’s World (5-9) — John’s five-year championship-bracket streak ended, but 1.13 remains available. Wesley just scored 200.88 and arrives carrying the only 200-point total on this side of the bracket.",
           "5™ (5-9) vs. Austin’s Finest (5-9) — Kevin had the bye and a new starting quarterback emerge in Daniel Jones. Dustin has scored 401.78 over two weeks and may have to replace Chase Brown.",
           "Because Casey Said So (8-6) vs. Dixienormous (7-7) — Frank and Keller play for fifth place after first-round exits that were less humiliating than the margins suggest.",
@@ -118,7 +118,6 @@ export const weeklyColumns = [
           "Correct Bracket, Correct Time: Wesley, for answering a 5-9 regular season with 200.88 when the prize became a first-round pick.",
           "Two-Week Furnace: Dustin, whose 401.78 points since Week 14 have turned Austin’s Finest into the favorite nobody wanted on the consolation side.",
           "Best Losing Score: Keller, whose 149.98 would have won three of the other active bracket games and instead lost by 64.11.",
-          "Bench Without Consequence: Casey, whose 49.70 from Gibbs looked terrible only until remembering that bye weeks do not award style points either.",
         ],
         paragraphs: [
           "The byes are gone. Jason and Casey now receive Tommy and Brandon, two teams that combined for 388.58 in the opening round. John and Kevin receive Wesley and Dustin, who combined for 397.87 while chasing the pick nobody is allowed to trade. Four games now determine two finals. December has stopped offering warm-up questions.",
