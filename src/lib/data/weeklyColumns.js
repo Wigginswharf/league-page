@@ -1,5 +1,132 @@
 export const weeklyColumns = [
   {
+    slug: "2026-brandon-214-semifinals-week-15",
+    issue: "2026 Week 15 Recap + Week 16 Semifinal Outlook",
+    publishedAt: "2026-12-23T16:00:00.000Z",
+    title: "Brandon Scored 214. The Bye Week Is Over Now.",
+    dek: "Skip’s Picks and Sweet Tooth reached the championship semifinals, Wesley and Dustin kept chasing 1.13, and four managers learned that December does not grade on effort.",
+    readTime: "12 min read",
+    tags: [
+      "Week 15",
+      "Week 16 Outlook",
+      "Playoffs",
+      "Toilet Bowl",
+      "Results",
+      "Transactions",
+      "NFL News",
+    ],
+    sections: [
+      {
+        heading: "Brandon scored 214 and made Casey’s bye feel considerably shorter",
+        paragraphs: [
+          "Skip’s Picks beat Dixienormous 214.09 to 149.98, the highest score in either bracket and Brandon’s second consecutive week at 209 or better. Christian McCaffrey scored 41.95, Chuba Hubbard 37.75, Tony Pollard 31.05, Chris Olave 29.40 and Mike Evans 23.60. Drake London contributed zero after leaving with a concussion. Brandon still reached 199.09 before the Broncos defense and Brandon Aubrey supplied the final 15.",
+          "Keller did not collapse. Blake Corum scored 37.15, Joe Burrow 26.13, New Orleans’ defense 25.50 and three more starters reached double figures. That lineup would have beaten Frank, Josh, Brittany, Casey’s idle total and Jason’s idle total. It happened to draw the one opponent capable of treating 150 like an opening bid.",
+          "The reward is Rabbit Walrus, the No. 2 seed, in the semifinal. Casey spent the bye watching Jahmyr Gibbs score 49.70 from a bench slot that had no bracket consequence. The slot matters again now. So does Brandon’s little 423.09-point two-week warning shot.",
+        ],
+      },
+      {
+        heading: "Tommy ended Frank’s run without needing Dak Prescott",
+        paragraphs: [
+          "Sweet Tooth beat Because Casey Said So 174.49 to 138.79 behind 38.89 from Caleb Williams, 26.55 from Sean Tucker and at least 20 points from Luther Burden III, Pat Bryant and Jonah Coleman. Dak Prescott scored 28.79 on Tommy’s bench. Audric Estime scored 28.55 there too. Depth is especially charming when the starters have already won by 35.70.",
+          "Frank received 38.05 from Kenneth Walker III and 32.70 from Cam Skattebo, but Mike Gesicki, Omar Cooper Jr. and Denzel Boston combined for five points. Because Casey Said So entered the playoffs on a three-game losing streak and leaves after a fourth. Tommy advances to face No. 1 seed Warren’s Moon Pies, whose bye-week lineup totaled 147.00 without affecting the bracket.",
+          "The championship field is down to Jason, Casey, Tommy and Brandon. Jason and Casey earned the week off. Tommy and Brandon earned the right to remove it from them.",
+        ],
+        source: {
+          label: "League Constitution — Section 5.1",
+          href: "/constitution#section-5",
+        },
+      },
+      {
+        heading: "Wesley and Dustin turned the Toilet Bowl into a pair of warnings",
+        paragraphs: [
+          "Warren’s World beat Badkittens 200.88 to 146.76. Tetairoa McMillan supplied 45.10, Brock Purdy 36.48, Baltimore’s defense 24.00 and Rome Odunze 22.20. Brittany received 33.25 from Khalil Shakir, 25.50 from James Cook III, 24.00 from Josh Jacobs and 23.15 from Rhamondre Stevenson. Patrick Mahomes scored 7.51, and the remaining five starters produced 32.35. Wesley’s margin was 54.12.",
+          "Austin’s Finest beat Sugar Tits 196.99 to 123.10 behind Josh Allen’s 44.49, DJ Moore’s 37.30, Braelon Allen’s 26.60 and Jacksonville’s defense at 24.50. Josh left 28.00 from Brock Bowers, 24.85 from Jordan Addison and 20.00 from the Jets defense on the bench, but fixing all three decisions would not have closed a 73.89-point gap.",
+          "Wesley advances to face John. Dustin advances to face Kevin. The two winners meet for the Toilet Bowl title and the untradeable 1.13 consolation compensatory pick in the 2027 rookie draft. It cannot be traded, packaged or converted into future emotional security. The winner has to make the pick.",
+        ],
+        source: {
+          label: "League Constitution — Section 3.1",
+          href: "/constitution#section-3",
+        },
+      },
+      {
+        heading: "Week 15 left four survivors and four receipts",
+        bullets: [
+          "Skip’s Picks 214.09, Dixienormous 149.98 — Brandon won by 64.11 despite London’s zero and advanced to face Casey.",
+          "Sweet Tooth 174.49, Because Casey Said So 138.79 — Tommy won by 35.70 and advanced to face Jason.",
+          "Warren’s World 200.88, Badkittens 146.76 — Wesley won by 54.12 and advanced to face John for a place in the 1.13 final.",
+          "Austin’s Finest 196.99, Sugar Tits 123.10 — Dustin won by 73.89 and advanced to face Kevin for the other place in the 1.13 final.",
+        ],
+        paragraphs: [
+          "Frank and Keller move to the championship bracket’s fifth-place game. Brittany and Josh move to the Toilet Bowl’s fifth-place game. Elimination ended four title paths, not four schedules.",
+        ],
+      },
+      {
+        heading: "Jason spent $25; Wednesday’s survivors shopped for depth",
+        bullets: [
+          "Thursday, December 17 — Jason spent $25 on Josh Williams. Casey’s zero-dollar claim for Williams failed because Jason’s bid won. Jason then dropped Jam Miller on Friday, December 18.",
+          "Wednesday, December 23 — Brandon added Savion Williams for zero dollars and dropped Kedon Slovis. He also added Tommy DeVito for zero dollars and dropped Andy Dalton.",
+          "Wednesday, December 23 — Wesley added kicker Ryan Fitzgerald for zero dollars and dropped Devin Singletary. Tommy’s zero-dollar Fitzgerald claim failed because Wesley received the player.",
+          "Wednesday, December 23 — Tommy added kicker Tyler Loop for zero dollars and dropped Drew Stevens.",
+        ],
+        paragraphs: [
+          "One correction from last week: the failed Josh Williams claim belonged to Casey, not Brandon. Jason followed it with the successful $25 claim the next morning.",
+          "No trade completed during the period, none remains in Sleeper’s normal processing period and the traded-pick ledger remains unchanged at 32 entries. The deadline has turned the market into waivers, contingency plans and kickers selected with the gravity of a papal conclave.",
+        ],
+      },
+      {
+        heading: "The semifinal injury report found Casey, Brandon and Dustin immediately",
+        paragraphs: [
+          "Bijan Robinson left Atlanta’s win after knocking knees with a defender, but coach Kevin Stefanski said Robinson believed he could have returned and was held out to avoid further risk. Drake London left the same game with a concussion and entered the protocol. That places Casey’s lead back and Brandon’s starting receiver on opposite sides of a semifinal with very different medical conversations.",
+          "Dustin’s Chase Brown suffered an ankle sprain, was limited Tuesday and is considered a legitimate question for Saturday. His Week 16 availability was initially reported as in real doubt, while Zac Taylor said Brown still has a chance to play. Austin’s Finest just survived the first round with Brown scoring 14.35. Kevin now gets to watch that ankle decide how much assistance 5™ receives.",
+        ],
+        source: {
+          label: "NFL.com — Tuesday, December 22 league updates",
+          href: "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22",
+        },
+      },
+      {
+        heading: "Lawrence is progressing, Davante may return and Atlanta changed quarterbacks again",
+        paragraphs: [
+          "Trevor Lawrence missed Week 15 while still in concussion protocol, which pushed Brandon to Geno Smith. Jacksonville coach Liam Coen said Monday that Lawrence continues to advance and is expected to handle most of the practice work this week. Brandon’s latest answer was to release Andy Dalton for Tommy DeVito, because apparently the postseason quarterback room must also function as performance art.",
+          "John may get Davante Adams back for the Toilet Bowl semifinal after the Rams opened his 21-day practice window with hopes he can play Friday. Kevin received a different kind of option: Atlanta will start Daniel Jones against Tampa Bay, sending Dalton back to the bench. In a Superflex semifinal for 1.13, a surprise starting quarterback is not news. It is found money wearing shoulder pads.",
+          "Elsewhere, Josh’s Joe Milton III suffered a high ankle sprain and is expected to miss substantial time, with Tanner McKee named Philadelphia’s Week 16 starter. Brittany’s Rashod Bateman was placed on the Commissioner’s Exempt List on Tuesday and cannot practice or attend games. Neither manager remains alive for 1.13, but dynasty rosters keep collecting consequences after brackets stop being polite.",
+        ],
+        source: {
+          label: "NFL.com — December 21–22 league updates",
+          href: "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22",
+        },
+      },
+      {
+        heading: "Week 16 outlook: four games decide both finals",
+        paragraphs: [
+          "Week 16 runs Thursday, December 24 through Monday, December 28, in Central time. All six league matchups were 0.00-0.00 Wednesday morning. The championship and Toilet Bowl semifinals are single-week eliminations.",
+        ],
+        bullets: [
+          "Warren’s Moon Pies (12-2) vs. Sweet Tooth (10-4) — Jason owns the No. 1 seed and the league’s best record. Tommy arrives with 174.49, a healthy Dak Prescott decision and five Week 15 starters above 20 points.",
+          "Rabbit Walrus (11-3) vs. Skip’s Picks (9-5) — Brandon has scored 423.09 across the last two weeks. Casey gets Gibbs back into a meaningful lineup and now has to solve the hottest team in the bracket while monitoring Bijan Robinson.",
+          "SNAFU (6-8) vs. Warren’s World (5-9) — John’s five-year championship-bracket streak ended, but 1.13 remains available. Wesley just scored 200.88 and arrives carrying the only 200-point total on this side of the bracket.",
+          "5™ (5-9) vs. Austin’s Finest (5-9) — Kevin had the bye and a new starting quarterback emerge in Daniel Jones. Dustin has scored 401.78 over two weeks and may have to replace Chase Brown.",
+          "Because Casey Said So (8-6) vs. Dixienormous (7-7) — Frank and Keller play for fifth place after first-round exits that were less humiliating than the margins suggest.",
+          "Badkittens (5-9) vs. Sugar Tits (1-13) — Brittany and Josh play for fifth in the Toilet Bowl. The 1.13 chase is over for both; the opportunity to avoid one final loss is not.",
+        ],
+      },
+      {
+        heading: "The Week 15 awards",
+        bullets: [
+          "Statement of the Week: Brandon, for scoring 214.09 one round before meeting Casey.",
+          "Balanced Demolition: Skip’s Picks, with five starters above 23 points and seven at 17.60 or better despite London’s zero.",
+          "Correct Bracket, Correct Time: Wesley, for answering a 5-9 regular season with 200.88 when the prize became a first-round pick.",
+          "Two-Week Furnace: Dustin, whose 401.78 points since Week 14 have turned Austin’s Finest into the favorite nobody wanted on the consolation side.",
+          "Best Losing Score: Keller, whose 149.98 would have won three of the other active bracket games and instead lost by 64.11.",
+          "Bench Without Consequence: Casey, whose 49.70 from Gibbs looked terrible only until remembering that bye weeks do not award style points either.",
+        ],
+        paragraphs: [
+          "The byes are gone. Jason and Casey now receive Tommy and Brandon, two teams that combined for 388.58 in the opening round. John and Kevin receive Wesley and Dustin, who combined for 397.87 while chasing the pick nobody is allowed to trade. Four games now determine two finals. December has stopped offering warm-up questions.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "2026-keller-lost-by-99-made-playoffs-week-14",
     issue: "2026 Week 14 Recap + Week 15 Playoff Outlook",
     publishedAt: "2026-12-16T16:04:44.000Z",
