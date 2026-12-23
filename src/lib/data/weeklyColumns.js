@@ -20,7 +20,7 @@ export const weeklyColumns = [
         heading: "Brandon scored 214 and made Casey’s bye feel considerably shorter",
         paragraphs: [
           "Skip’s Picks beat Dixienormous 214.09 to 149.98, the highest score in either bracket and Brandon’s second consecutive week at 209 or better. Christian McCaffrey scored 41.95, Chuba Hubbard 37.75, Tony Pollard 31.05, Chris Olave 29.40 and Mike Evans 23.60. Drake London contributed zero after leaving with a concussion. Brandon still reached 199.09 before the Broncos defense and Brandon Aubrey supplied the final 15.",
-          "Keller did not collapse. Blake Corum scored 37.15, Joe Burrow 26.13, New Orleans’ defense 25.50 and three more starters reached double figures. That lineup would have won three of the other active bracket games. It happened to draw the one opponent capable of treating 150 like an opening bid.",
+          "Keller did not collapse. Blake Corum scored 37.15, Joe Burrow 26.13, New Orleans’ defense 25.50 and three more starters reached double figures. His 149.98 was the highest score among the four first-round losers—11.19 more than Frank, 3.22 more than Brittany and 26.88 more than Josh. It would not have beaten Tommy or either advancing team from the Toilet Bowl. Keller simply drew the opponent capable of treating 150 like an opening bid.",
           "The reward is Rabbit Walrus, the No. 2 seed, in the semifinal. So is Brandon’s little 423.09-point two-week warning shot.",
         ],
       },
@@ -117,7 +117,7 @@ export const weeklyColumns = [
           "Balanced Demolition: Skip’s Picks, with five starters above 23 points and seven at 17.60 or better despite London’s zero.",
           "Correct Bracket, Correct Time: Wesley, for answering a 5-9 regular season with 200.88 when the prize became a first-round pick.",
           "Two-Week Furnace: Dustin, whose 401.78 points since Week 14 have turned Austin’s Finest into the favorite nobody wanted on the consolation side.",
-          "Best Losing Score: Keller, whose 149.98 would have won three of the other active bracket games and instead lost by 64.11.",
+          "Best Losing Score: Keller, whose 149.98 led all four first-round losers and still lost by 64.11.",
         ],
         paragraphs: [
           "The byes are gone. Jason and Casey now receive Tommy and Brandon, two teams that combined for 388.58 in the opening round. John and Kevin receive Wesley and Dustin, who combined for 397.87 while chasing the pick nobody is allowed to trade. Four games now determine two finals. December has stopped offering warm-up questions.",
