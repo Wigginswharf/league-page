@@ -4,7 +4,7 @@ export const weeklyColumns = [
     issue: "2026 Week 16 Recap + Week 17 Finals",
     publishedAt: "2026-12-30T16:00:21.000Z",
     title: "Samaje Perine Crashed the Title Game.",
-    dek: "Brandon and Tommy knocked out both bye seeds. Kevin and Wesley will settle the 1.13, and Frank already moved up a spot in the rookie draft.",
+    dek: "Brandon is playing for title No. 3. Tommy can win his second straight and tie him at two. Kevin and Wesley will settle the 1.13.",
     readTime: "6 min read",
     tags: ["Week 16", "Week 17 Outlook", "Playoffs", "Toilet Bowl", "Transactions", "NFL News"],
     sections: [
@@ -77,7 +77,7 @@ export const weeklyColumns = [
           "Finals week · Thursday, December 31–Monday, January 4, Central time. Baltimore at Cincinnati opens the week Thursday at 7:15 p.m. CT.",
         ],
         bullets: [
-          "Championship · Sweet Tooth (10–4) vs. Skip’s Picks (9–5). Tommy already has his name on the league and a chance to keep it there. Brandon has three straight 200-point weeks and a chance to make everybody learn a new name. First place pays $300 and sets the original rookie slot at 1.12. Second pays $200 and sets it at 1.11. Brandon’s original first already belongs to Josh, so Sugar Tits has a rooting interest even after its last game.",
+          "Championship · Sweet Tooth (10–4) vs. Skip’s Picks (9–5). Brandon is one win from his third championship. Tommy is one win from tying him at two and doing it the way Brandon did: back to back. Brandon comes in with three straight 200-point weeks. Tommy just beat the top seed by 63.36. First place pays $300 and sets the original rookie slot at 1.12. Second pays $200 and sets it at 1.11. Brandon’s original first already belongs to Josh, so Sugar Tits has a rooting interest even after its last game.",
           "Championship third place · Warren’s Moon Pies (12–2) vs. Rabbit Walrus (11–3). The winner gets $100 and determines the 1.10 rookie slot. Fourth determines 1.09. Jason’s original first belongs to John, and Casey’s belongs to Wesley, so the money and the draft stakes land in different pockets.",
           "Toilet Bowl final · Warren’s World (5–9) vs. 5™ (5–9). Wesley has McMillan and both Warrens. Kevin just got 70.40 from two running backs. One of them gets to make a pick after the rest of the league thinks Round 1 is over.",
           "Toilet Bowl third place · SNAFU (6–8) vs. Austin’s Finest (5–9). John and Dustin meet for third in the consolation bracket. Dustin’s next lineup decision starts with Chase Brown on Thursday.",
