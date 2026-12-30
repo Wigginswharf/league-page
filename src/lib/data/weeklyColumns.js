@@ -1,5 +1,89 @@
 export const weeklyColumns = [
   {
+    slug: "2026-perine-crashes-the-title-game-week-16",
+    issue: "2026 Week 16 Recap + Week 17 Finals",
+    publishedAt: "2026-12-30T16:00:21.000Z",
+    title: "Samaje Perine Crashed the Title Game.",
+    dek: "Brandon and Tommy knocked out both bye seeds. Kevin and Wesley will settle the 1.13, and Frank already moved up a spot in the rookie draft.",
+    readTime: "6 min read",
+    tags: ["Week 16", "Week 17 Outlook", "Playoffs", "Toilet Bowl", "Transactions", "NFL News"],
+    sections: [
+      {
+        heading: "Brandon had Samaje Perine. That was everybody else’s problem.",
+        paragraphs: [
+          "Week 16 recap · December 24–28, Central time.",
+          "Skip’s Picks beat Rabbit Walrus 202.34 to 148.57. Samaje Perine put up 45.60 in Chase Brown’s absence, Caleb Douglas added 34.00 and Chuba Hubbard chipped in 31.45. Christian McCaffrey scored 12.20. Imagine telling Casey on Thursday that he’d hold McCaffrey to 12 and still lose by 53.77.",
+          "Jahmyr Gibbs gave Casey 30.65 and Isaiah Likely added 25.60. Bijan Robinson and Drake London both missed Atlanta’s game, leaving a hole on each side. Brandon filled his with a lineup that has now scored 209.00, 214.09 and 202.34 in consecutive weeks. At some point the weekly high score ought to start charging him rent.",
+        ],
+      },
+      {
+        heading: "Sweet Tooth took the other bye seed out with the trash",
+        paragraphs: [
+          "Tommy beat Jason 192.35 to 128.99. Sean Tucker scored 36.40, Jaxon Smith-Njigba 34.45 and Pat Bryant 33.10. Caleb Williams gave Tommy 9.85 at quarterback, and he still won by 63.36. The man could have started an answering machine there.",
+          "D’Andre Swift led Warren’s Moon Pies with 26.75. Nico Collins and Trey McBride combined for 8.75. Jason’s 12–2 regular season bought a bye and the top seed. It couldn’t buy another Sunday in the championship bracket.",
+        ],
+      },
+      {
+        heading: "Kevin and Wesley get one game for 1.13",
+        paragraphs: [
+          "5™ beat Austin’s Finest 178.62 to 148.85. Ashton Jeanty and Jacory Croskey-Merritt combined for 70.40, and Cam Little kicked in 18.00. Dustin got 36.74 from Josh Allen and 32.00 from Braelon Allen, plus a zero from the inactive Chase Brown. Perine had Brown’s workload, and Brandon had Perine.",
+          "Warren’s World beat SNAFU 148.34 to 109.73. Brock Purdy scored 1.64, so Tetairoa McMillan (28.70), Justice Hill (28.30), Baltimore’s defense (23.00) and Tyler Warren (21.30) took over. Wesley is one win away from turning a 5–9 season into an extra first-round pick. So is Kevin.",
+          "The Toilet Bowl winner earns the untradeable 1.13 consolation compensatory pick in the 2027 rookie draft.",
+        ],
+        source: { label: "League Constitution · Section 3.1", href: "/constitution#section-3" },
+      },
+      {
+        heading: "Frank got his draft slot. Brittany got the last word.",
+        bullets: [
+          "Because Casey Said So 163.02, Dixienormous 142.83 — Frank took fifth in the championship bracket and locked up 1.07. Keller’s sixth-place finish puts his original pick at 1.08. Spencer Rattler scored 35.07 and Cleveland’s defense added 29.50 for Frank, while Joe Burrow led Keller with 30.93.",
+          "Badkittens 149.04, Sugar Tits 66.60 — Brittany finished fifth in the Toilet Bowl behind 29.30 from Khalil Shakir and 23.00 from Tampa Bay’s defense. That placement game leaves their rookie draft slots where the regular-season standings put them.",
+        ],
+      },
+      {
+        heading: "Brandon went shopping before breakfast",
+        bullets: [
+          "Thursday, December 24 — John added A.J. Dillon as a free agent.",
+          "Wednesday, December 30, 2:14 a.m. Central — Brandon claimed Brevyn Spann-Ford for $0 and dropped Greg Dulcich. He also claimed Jameis Winston for $0 and dropped Tommy DeVito. His $0 claim on Cade Klubnik failed because it would have put Skip’s Picks over the roster limit.",
+        ],
+        paragraphs: ["No trades completed or are processing, and no draft picks changed hands."],
+      },
+      {
+        heading: "The Bengals backfield gets the first word on finals week",
+        paragraphs: [
+          "Cincinnati listed Chase Brown as a full participant on its estimated Tuesday report and Samaje Perine as limited with a knee injury. The Bengals play Baltimore on New Year’s Eve. Brandon may have to make his championship call on the guy who got him there before the rest of the bracket has even picked a quarterback.",
+        ],
+        source: { label: "Bengals · Week 17 injury report", href: "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals" },
+      },
+      {
+        heading: "Two missing Falcons and an uncertain future for Bucky Irving",
+        paragraphs: [
+          "Bijan Robinson (knee) and Drake London (concussion) both missed Week 16. Their status matters again Sunday against New Orleans, with Daniel Jones expected to start Atlanta’s final two games. Bucky Irving missed the same matchup with an ankle injury and a personal matter. In a since-deleted post Sunday, he said he was done playing for Tampa Bay. Sean Tucker put up 36.40 for Tommy with Irving out, and the Bucs get the Rams in Week 17.",
+        ],
+        source: { label: "NFL · Week 16 Falcons and Buccaneers injury news", href: "https://www.nfl.com/news/bijan-robinson-drake-london-bucky-irving-to-miss-falcons-buccaneers-game" },
+      },
+      {
+        heading: "Tommy lost a quarterback and Brandon picked up his replacement",
+        paragraphs: [
+          "J.J. McCarthy broke the thumb on his throwing hand Monday. The Giants named Jameis Winston the Week 17 starter against Dallas, giving Brandon another quarterback option in the one-QB league. Elsewhere, Pittsburgh is turning to rookie Drew Allar, Miami put Malik Willis on injured reserve, and Washington signed Jauan Jennings to its practice squad.",
+        ],
+        source: { label: "Giants · McCarthy injury and Winston named starter", href: "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17" },
+      },
+      {
+        heading: "Week 17: Two finals, two third-place games",
+        paragraphs: [
+          "Finals week · Thursday, December 31–Monday, January 4, Central time. Baltimore at Cincinnati opens the week Thursday at 7:15 p.m. CT.",
+        ],
+        bullets: [
+          "Championship · Sweet Tooth (10–4) vs. Skip’s Picks (9–5). Tommy already has his name on the league and a chance to keep it there. Brandon has three straight 200-point weeks and a chance to make everybody learn a new name. First place pays $300 and sets the original rookie slot at 1.12. Second pays $200 and sets it at 1.11. Brandon’s original first already belongs to Josh, so Sugar Tits has a rooting interest even after its last game.",
+          "Championship third place · Warren’s Moon Pies (12–2) vs. Rabbit Walrus (11–3). The winner gets $100 and determines the 1.10 rookie slot. Fourth determines 1.09. Jason’s original first belongs to John, and Casey’s belongs to Wesley, so the money and the draft stakes land in different pockets.",
+          "Toilet Bowl final · Warren’s World (5–9) vs. 5™ (5–9). Wesley has McMillan and both Warrens. Kevin just got 70.40 from two running backs. One of them gets to make a pick after the rest of the league thinks Round 1 is over.",
+          "Toilet Bowl third place · SNAFU (6–8) vs. Austin’s Finest (5–9). John and Dustin meet for third in the consolation bracket. Dustin’s next lineup decision starts with Chase Brown on Thursday.",
+        ],
+        source: { label: "NFL · Week 17 schedule", href: "https://www.nfl.com/news/week-17-schedule-change" },
+      },
+    ],
+  },
+  {
     slug: "2026-brandon-214-semifinals-week-15",
     issue: "2026 Week 15 Recap + Week 16 Semifinal Outlook",
     publishedAt: "2026-12-23T16:00:00.000Z",
