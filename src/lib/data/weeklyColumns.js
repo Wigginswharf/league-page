@@ -9,35 +9,38 @@ export const weeklyColumns = [
     tags: ["Week 16", "Week 17 Outlook", "Playoffs", "Toilet Bowl", "Transactions", "NFL News"],
     sections: [
       {
-        heading: "Brandon had Samaje Perine. That was everybody else’s problem.",
-        paragraphs: [
+        "heading": "Casey survived McCaffrey. Then came Samaje Perine.",
+        "paragraphs": [
           "Week 16 recap · December 24–28, Central time.",
-          "Skip’s Picks beat Rabbit Walrus 202.34 to 148.57. Samaje Perine put up 45.60 in Chase Brown’s absence, Caleb Douglas added 34.00 and Chuba Hubbard chipped in 31.45. Christian McCaffrey scored 12.20. Imagine telling Casey on Thursday that he’d hold McCaffrey to 12 and still lose by 53.77.",
-          "Jahmyr Gibbs gave Casey 30.65 and Isaiah Likely added 25.60. Bijan Robinson and Drake London both missed Atlanta’s game, leaving a hole on each side. Brandon filled his with a lineup that has now scored 209.00, 214.09 and 202.34 in consecutive weeks. At some point the weekly high score ought to start charging him rent.",
-        ],
+          "If you’d offered Casey 12.20 from Christian McCaffrey before kickoff, he’d have taken it and asked what the catch was. The catch was Samaje Perine. The guy filling in for Chase Brown scored 45.60, and Skip’s Picks beat Rabbit Walrus 202.34 to 148.57.",
+          "Jahmyr Gibbs and Isaiah Likely gave Casey a respectable 56.25 between them. Brandon got another 34 from Caleb Douglas and 31.45 from Chuba Hubbard. At this point, looking for the weak spot in Brandon’s lineup is how you end up getting beat by Caleb Douglas. Skip has cleared 200 three weeks running."
+        ]
       },
       {
-        heading: "Sweet Tooth took the other bye seed out with the trash",
-        paragraphs: [
-          "Tommy beat Jason 192.35 to 128.99. Sean Tucker scored 36.40, Jaxon Smith-Njigba 34.45 and Pat Bryant 33.10. Caleb Williams gave Tommy 9.85 at quarterback, and he still won by 63.36. The man could have started an answering machine there.",
-          "D’Andre Swift led Warren’s Moon Pies with 26.75. Nico Collins and Trey McBride combined for 8.75. Jason’s 12–2 regular season bought a bye and the top seed. It couldn’t buy another Sunday in the championship bracket.",
-        ],
+        "heading": "Tommy got single digits at quarterback and won by 63",
+        "paragraphs": [
+          "Caleb Williams scored 9.85. You see that in your semifinal lineup and start checking what time the third-place game kicks off. Tommy could put his phone down. Sean Tucker, Jaxon Smith-Njigba and Pat Bryant each cleared 33, and Sweet Tooth beat Warren’s Moon Pies 192.35 to 128.99.",
+          "Jason went 12–2 and earned the right to watch everybody else sweat through the first round. A week later, he was out of the title race because Tommy got 36.40 from Sean Tucker. Fantasy football is a very stupid hobby."
+        ]
       },
       {
-        heading: "Kevin and Wesley get one game for 1.13",
-        paragraphs: [
-          "5™ beat Austin’s Finest 178.62 to 148.85. Ashton Jeanty and Jacory Croskey-Merritt combined for 70.40, and Cam Little kicked in 18.00. Dustin got 36.74 from Josh Allen and 32.00 from Braelon Allen, plus a zero from the inactive Chase Brown. Perine had Brown’s workload, and Brandon had Perine.",
-          "Warren’s World beat SNAFU 148.34 to 109.73. Brock Purdy scored 1.64, so Tetairoa McMillan (28.70), Justice Hill (28.30), Baltimore’s defense (23.00) and Tyler Warren (21.30) took over. Wesley is one win away from turning a 5–9 season into an extra first-round pick. So is Kevin.",
-          "The Toilet Bowl winner earns the untradeable 1.13 consolation compensatory pick in the 2027 rookie draft.",
+        "heading": "The Toilet Bowl final is set, despite Brock Purdy",
+        "paragraphs": [
+          "Dustin got nearly 69 points from the Allens and still needed help from the one spot that couldn’t give him any. Chase Brown was inactive. His replacement went off in the other bracket. Meanwhile, Ashton Jeanty and Jacory Croskey-Merritt put up 70.40 between them, and Kevin took the final berth 178.62 to 148.85.",
+          "Wesley got 1.64 from a quarterback who actually played. Somehow that was John’s problem. Tetairoa McMillan and Justice Hill combined for 57, and Warren’s World beat SNAFU 148.34 to 109.73. Now two 5–9 teams are one win from walking out of December with an extra first-rounder.",
+          "The Toilet Bowl winner earns the untradeable 1.13 consolation compensatory pick in the 2027 rookie draft."
         ],
-        source: { label: "League Constitution · Section 3.1", href: "/constitution#section-3" },
+        "source": {
+          "label": "League Constitution · Section 3.1",
+          "href": "/constitution#section-3"
+        }
       },
       {
-        heading: "Frank got his draft slot. Brittany got the last word.",
-        bullets: [
-          "Because Casey Said So 163.02, Dixienormous 142.83 — Frank took fifth in the championship bracket and locked up 1.07. Keller’s sixth-place finish puts his original pick at 1.08. Spencer Rattler scored 35.07 and Cleveland’s defense added 29.50 for Frank, while Joe Burrow led Keller with 30.93.",
-          "Badkittens 149.04, Sugar Tits 66.60 — Brittany finished fifth in the Toilet Bowl behind 29.30 from Khalil Shakir and 23.00 from Tampa Bay’s defense. That placement game leaves their rookie draft slots where the regular-season standings put them.",
-        ],
+        "heading": "Frank got his draft slot. Brittany got the last word.",
+        "paragraphs": [
+          "Frank beat Keller 163.02 to 142.83 for fifth in the championship bracket. Joe Burrow put up 30.93. Spencer Rattler outscored him anyway, because apparently there was one more indignity left in Keller’s playoff run. Frank gets 1.07. Keller’s original pick is 1.08.",
+          "Brittany beat Josh 149.04 to 66.60 for fifth in the Toilet Bowl. Khalil Shakir and Tampa Bay’s defense nearly caught Sugar Tits by themselves. The regular-season standings still set their rookie draft slots, so Brittany has bragging rights and Josh has a long time to think of a comeback."
+        ]
       },
       {
         heading: "Brandon went shopping before breakfast",
