@@ -9,25 +9,25 @@ export const weeklyColumns = [
     tags: ["Week 16", "Week 17 Outlook", "Playoffs", "Toilet Bowl", "Transactions", "NFL News"],
     sections: [
       {
-        "heading": "Casey survived McCaffrey. Then came Samaje Perine.",
+        "heading": "Brandon’s depth broke open the semifinal",
         "paragraphs": [
           "Week 16 recap · December 24–28, Central time.",
           "If you’d offered Casey 12.20 from Christian McCaffrey before kickoff, he’d have taken it and asked what the catch was. The catch was Samaje Perine. The guy filling in for Chase Brown scored 45.60, and Skip’s Picks beat Rabbit Walrus 202.34 to 148.57.",
-          "Jahmyr Gibbs and Isaiah Likely gave Casey a respectable 56.25 between them. Brandon got another 34 from Caleb Douglas and 31.45 from Chuba Hubbard. At this point, looking for the weak spot in Brandon’s lineup is how you end up getting beat by Caleb Douglas. Skip has cleared 200 three weeks running."
+          "Gibbs and Isaiah Likely kept Casey’s side of the matchup respectable with 56.25 between them. What made the difference was what each team had behind its headliners. Brandon got 34 from Caleb Douglas and 31.45 from Chuba Hubbard on top of Perine’s big game. He’s crossed 200 three weeks in a row, and the semifinal was the best evidence yet that the rest of his lineup can carry him when McCaffrey has a quiet week."
         ]
       },
       {
         "heading": "Tommy got single digits at quarterback and won by 63",
         "paragraphs": [
-          "Caleb Williams scored 9.85. You see that in your semifinal lineup and start checking what time the third-place game kicks off. Tommy could put his phone down. Sean Tucker, Jaxon Smith-Njigba and Pat Bryant each cleared 33, and Sweet Tooth beat Warren’s Moon Pies 192.35 to 128.99.",
-          "Jason went 12–2 and earned the right to watch everybody else sweat through the first round. A week later, he was out of the title race because Tommy got 36.40 from Sean Tucker. Fantasy football is a very stupid hobby."
+          "Jason had the better quarterback score in a semifinal he lost by 63.36. That tells you how thoroughly Tommy won everywhere else. Sean Tucker, Jaxon Smith-Njigba and Pat Bryant each cleared 33, and Sweet Tooth beat the top seed 192.35 to 128.99.",
+          "D’Andre Swift gave Jason a game to work with. Nico Collins and Trey McBride combined for 8.75, and nobody else on Warren’s Moon Pies cracked 25. Tommy’s best three starters would have outscored Jason’s best four. After a 12–2 regular season and a bye, that’s a rough way to find out you’re playing for third."
         ]
       },
       {
         "heading": "The Toilet Bowl final is set, despite Brock Purdy",
         "paragraphs": [
           "Dustin got nearly 69 points from the Allens and still needed help from the one spot that couldn’t give him any. Chase Brown was inactive. His replacement went off in the other bracket. Meanwhile, Ashton Jeanty and Jacory Croskey-Merritt put up 70.40 between them, and Kevin took the final berth 178.62 to 148.85.",
-          "Wesley got 1.64 from a quarterback who actually played. Somehow that was John’s problem. Tetairoa McMillan and Justice Hill combined for 57, and Warren’s World beat SNAFU 148.34 to 109.73. Now two 5–9 teams are one win from walking out of December with an extra first-rounder.",
+          "John had a real opening when Brock Purdy scored 1.64. Bryce Young gave SNAFU the edge at quarterback, but John couldn’t press it. None of his other starters reached 16, while Tetairoa McMillan and Justice Hill combined for 57 on Wesley’s side. Warren’s World won 148.34 to 109.73 and gets Kevin in a final between two teams that went 5–9.",
           "The Toilet Bowl winner earns the untradeable 1.13 consolation compensatory pick in the 2027 rookie draft."
         ],
         "source": {
